@@ -1,0 +1,157 @@
+{
+ "type": "shaketune",
+ "session": "20261206-160249",
+ "command": "CREATE_VIBRATIONS_PROFILE",
+ "params": {
+  "SIZE": 100.0,
+  "Z_HEIGHT": 20.0,
+  "MAX_SPEED": 200.0,
+  "SPEED_INCREMENT": 2.0,
+  "ACCEL": 3000.0,
+  "TRAVEL_SPEED": 120.0
+ },
+ "pairs": 2,
+ "warmup": false,
+ "runs": [
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "temperatures": {
+     "heater_bed": 100.0,
+     "extruder": 61.7
+    }
+   },
+   "start": "2026-12-06 16:02:49",
+   "end": "2026-12-06 16:16:35",
+   "stdata": "/home/pi/printer_data/config/ShakeTune_results/vibrations/vibrationsprofile_20261206_160250.stdata",
+   "sha256": "7091601fe0e4a0c339235c963becdc9e03adea48b197aa073cb798d0f2d6f826"
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "temperatures": {
+     "heater_bed": 100.1,
+     "extruder": 62.8
+    }
+   },
+   "start": "2026-12-06 16:16:36",
+   "end": "2026-12-06 16:30:21",
+   "stdata": "/home/pi/printer_data/config/ShakeTune_results/vibrations/vibrationsprofile_20261206_161636.stdata",
+   "sha256": "98b212b20b92b11fb7378f0a4b30fd43cfab3d304ead83c81c8cff1e57791e94"
+  },
+  {
+   "arm": "on",
+   "state": {
+    "enabled": true,
+    "active": {
+     "stepper_x": true,
+     "stepper_y": true
+    },
+    "temperatures": {
+     "heater_bed": 100.0,
+     "extruder": 62.9
+    }
+   },
+   "start": "2026-12-06 16:30:21",
+   "end": "2026-12-06 16:44:08",
+   "stdata": "/home/pi/printer_data/config/ShakeTune_results/vibrations/vibrationsprofile_20261206_163021.stdata",
+   "sha256": "2a936d36cf15d4173174921eb81fabb1b1035dbd9c5866eaae8d79bc8d465da5"
+  },
+  {
+   "arm": "off",
+   "state": {
+    "enabled": false,
+    "active": {
+     "stepper_x": false,
+     "stepper_y": false
+    },
+    "temperatures": {
+     "heater_bed": 100.0,
+     "extruder": 62.8
+    }
+   },
+   "start": "2026-12-06 16:44:08",
+   "end": "2026-12-06 16:57:56",
+   "stdata": "/home/pi/printer_data/config/ShakeTune_results/vibrations/vibrationsprofile_20261206_164408.stdata",
+   "sha256": "3095107b5b274a133f0fb70dc539d3943e2e05ed3636d7db38fae64442af5cfe"
+  }
+ ],
+ "kinematics": "corexy",
+ "period_mm": 0.8,
+ "meta": {
+  "time": "2026-12-06 16:57:56",
+  "plugin": "0.13.0-beta.5",
+  "software": "v0.13.0-770-gce7002be-dirty",
+  "firmware": "Klipper",
+  "step_history": "last-edge",
+  "kinematics": "corexy",
+  "harmonics": [
+   1,
+   2,
+   4,
+   8
+  ],
+  "steppers": {
+   "stepper_x": {
+    "step_dist": 0.003125,
+    "dir_inverted": false,
+    "phases": 256,
+    "driver": "tmc5160",
+    "mres": 2,
+    "intpol": 0,
+    "toff": 3,
+    "hstrt": 5,
+    "hend": 2,
+    "tbl": 2,
+    "tpfd": 4,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 1,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 31,
+    "globalscaler": 117,
+    "wavetable": "default",
+    "run_current": 1.4,
+    "period_mm": 0.8
+   },
+   "stepper_y": {
+    "step_dist": 0.003125,
+    "dir_inverted": false,
+    "phases": 256,
+    "driver": "tmc5160",
+    "mres": 2,
+    "intpol": 0,
+    "toff": 3,
+    "hstrt": 5,
+    "hend": 2,
+    "tbl": 2,
+    "tpfd": 4,
+    "chm": 0,
+    "vhighchm": 0,
+    "vhighfs": 0,
+    "en_pwm_mode": 1,
+    "tpwmthrs": 1048575,
+    "shaft": 0,
+    "semin": 0,
+    "irun": 31,
+    "globalscaler": 117,
+    "wavetable": "default",
+    "run_current": 1.4,
+    "period_mm": 0.8
+   }
+  }
+ }
+}
